@@ -3,7 +3,9 @@ atividade de banco de dados integrada com sistema em python
 
 nome e matriculas dos integrantes:
 
-Jhonas Rickson Ferreira Silva - 01893490 
+
+Jhonas Rickson Ferreira Silva - 01893490
+
 João Gabriel Ferreira Silva - 01893499
 
 Kauã Vaz Miranda da Silva - 01893477
